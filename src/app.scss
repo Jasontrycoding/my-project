@@ -1,0 +1,18 @@
+// 全局样式变量
+page {
+  --color-primary: #d4a0d4;
+  --color-primary-light: #f8e0f0;
+  --color-bg-start: #fce4ec;
+  --color-bg-mid: #f3e5f5;
+  --color-bg-end: #e8eaf6;
+  --color-text: #333;
+  --color-text-light: #9a7d9a;
+  --color-danger: #e05555;
+  --color-success: #8bca8b;
+
+  font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue',
+    'Microsoft YaHei', sans-serif;
+  font-size: 28rpx;
+  color: var(--color-text);
+  background: linear-gradient(135deg, var(--color-bg-start) 0%, var(--color-bg-mid) 50%, var(--color-bg-end) 100%);
+}

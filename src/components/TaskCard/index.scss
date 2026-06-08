@@ -1,0 +1,88 @@
+.task-card {
+  display: flex;
+  align-items: center;
+  padding: 28rpx 24rpx;
+  margin: 16rpx 24rpx;
+  background: #fff;
+  border-radius: 20rpx;
+  box-shadow: 0 2rpx 16rpx rgba(0, 0, 0, 0.06);
+  transition: all 0.2s ease;
+
+  &--done {
+    opacity: 0.7;
+    background: #f9f9f9;
+  }
+
+  &__check {
+    width: 48rpx;
+    height: 48rpx;
+    border-radius: 50%;
+    border: 3rpx solid #d4a0d4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 20rpx;
+    flex-shrink: 0;
+
+    &--done {
+      background: #d4a0d4;
+      border-color: #d4a0d4;
+    }
+  }
+
+  &__checkmark {
+    color: #fff;
+    font-size: 28rpx;
+    font-weight: bold;
+  }
+
+  &__body {
+    flex: 1;
+    overflow: hidden;
+  }
+
+  &__header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8rpx;
+  }
+
+  &__emoji {
+    font-size: 36rpx;
+    margin-right: 12rpx;
+  }
+
+  &__title {
+    font-size: 30rpx;
+    font-weight: 600;
+    color: #333;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  &__meta {
+    display: flex;
+    align-items: center;
+    gap: 16rpx;
+  }
+
+  &__status {
+    font-size: 22rpx;
+
+    &--done {
+      color: #8bca8b;
+    }
+
+    &--pending {
+      color: #e0a055;
+    }
+  }
+
+  &__arrow {
+    font-size: 36rpx;
+    color: #ccc;
+    margin-left: 12rpx;
+    flex-shrink: 0;
+  }
+}

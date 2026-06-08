@@ -1,0 +1,22 @@
+.freq-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 4rpx 16rpx;
+  border-radius: 20rpx;
+  background: #f0e6f6;
+  font-size: 22rpx;
+  color: #8b6baa;
+
+  &--urgent {
+    background: #ffe0e0;
+    color: #e05555;
+  }
+
+  &__label {
+    font-weight: 500;
+  }
+
+  &__countdown {
+    opacity: 0.8;
+  }
+}
